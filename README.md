@@ -47,7 +47,7 @@ graph TD
     
     Monitor -->|Trigger| Alert[Alert Module]
     Alert --> Console[Rich UI Output]
-    Alert --> Audio[winsound Beep (Continuous)]
+    Alert --> Audio["winsound Beep (Continuous)"]
 ```
 
 ### Components
