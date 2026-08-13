@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+alarms.json
+test_alarms.json
+.DS_Store
